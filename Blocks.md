@@ -9,3 +9,14 @@ Here is a list of all thermal fluids, their output fluids, and their temperature
 | Frigid Compound                | Warm Frigid Compound               | COOL (-25)             |
 | Scorching Compound             | Cold Scorching Compound            | HEAT (+10)             |
 | Superheated Scorching Compound | Cold Scorching Compound            | SUPERHEAT (+30)        |
+
+## Other blocks
+The following blocks from vanilla minecraft and create are integrated with Create: Thermantics:
+* All Furnace Types (Smoker, Blast Furnace, Furnace): Will emit heat when active
+* Lava: Will emit heat
+* Water: Will cool down when player is in water
+* Fire: Will emit heat
+* Campfire: Will emit heat when active
+* Torches: Will emit heat
+* Blaze Burner: Will emit heat when active (will be hotter when burner is superheated)
+* Fluid Tanks: Will emit heat / cold depending on content
