@@ -35,15 +35,8 @@ The thermal exchanger outputs temperature-neutral versions of the input fluid, w
 Yes. Nearly all numbers and values can be configured in the config. It is recommended to change the config through Creates config system.
 
 ## Compatability
-Create: Thermantics mainly uses the biome teperature attribute from vanilla minecraft. That should make it compatible with most mods that add new biomes to the game.
-
-Additionally the mod uses new tags to define certain behaviour:
-- "low_isolating": Use this tag for blocks that have a low thermal isolation
-- "high_isolating": Use this tag for blocks that have a high thermal isolation
-- "extreme_isolating": Use this tag for blocks that have a very high thermal isolation
-- "fluid_tank_hot_content": Use this tag for fluids that are supposed to emit heat when stored in a fluid tank
-- "fluid_tank_cold_content": Use this tag for fluids that are supposed to emit cold when stored in a fluid tank
-- "warm_
+Create: Thermantics mainly uses the biome teperature attribute from vanilla minecraft. That should make it compatible with most mods that add new biomes to the game. 
+If you have suggestions regarding compatibility, let me know via discord.
 
 ## Support
 For support / questions / bug reports you can add me on discord (Username: skytendo06).
