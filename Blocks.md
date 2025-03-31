@@ -1,4 +1,4 @@
-## The thermal exchanger
+## Thermal Exchanger
 The thermal exchanger has two internal tanks: An input and an output tank. Fluids can only be inserted into the internal input tank and can only be extracted from the internal output tank. You can only insert fluids using fluid pipes from the Create mod.
 
 When the input tank contains a valid thermal fluid, the thermal exchanger will either heat up or cool down the environment temperature around itself depending on the thermal fluid in the input tank. It will then fill its output tank with a temperature-neutral version of the input fluid. This outputted fluid can then be recycled to be used again as an input.
