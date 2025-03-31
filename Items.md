@@ -1,0 +1,2 @@
+## Thermometer
+The thermometer can be used to exactly measure the current player temperature. Keep in mind that the players temperature need a little time until it accurately reflects the environment temperature.
